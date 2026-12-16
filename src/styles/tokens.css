@@ -1,0 +1,39 @@
+:root {
+  /* ── Palette (B4) ── */
+  --bg-base: #FFFFFF;
+  --text-primary: #000000;
+  --text-secondary: #666666;
+  --accent: #0056D2; 
+  
+  /* ── Fonts (B1) ── */
+  --font-sans: var(--font-geist), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+
+  /* ── Spacing Tokens (B2) ── */
+  --spacing-0: 0px;
+  --spacing-25: 2px;
+  --spacing-50: 4px;
+  --spacing-75: 8px;
+  --spacing-100: 12px;
+  --spacing-200: 16px;
+  --spacing-300: 24px;
+  --spacing-400: 32px;
+  --spacing-500: 40px;
+  --spacing-600: 48px;
+  --spacing-700: 64px;
+  --spacing-800: 80px;
+  --spacing-900: 96px;
+
+  /* ── Radii (B3) ── */
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 9999px;
+
+  /* ── Motion (B7) ── */
+  --ease-base: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-500: 500ms;
+  --duration-300: 300ms;
+}

@@ -1,0 +1,63 @@
+@import url("../styles/tokens.css");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Text Styles (B1) ── */
+.heading-1 {
+  font-size: 3.75rem; /* text-6xl: 60px */
+  line-height: 1;
+  font-weight: 600; /* Semibold */
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.body-1 {
+  font-size: 1rem; /* text-base: 16px */
+  line-height: 1.5; /* 24px */
+  font-weight: 600;
+  text-wrap: pretty;
+}
+
+.body-2 {
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 500;
+  text-wrap: pretty;
+}
+
+.body-3 {
+  font-size: 1.125rem; /* text-lg: 18px */
+  line-height: 1.55; /* 28px */
+  font-weight: 400;
+  text-wrap: pretty;
+}
+
+.button-md {
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+/* ── Animation Utilities (B7) ── */
+.reveal-word {
+  display: inline-block;
+  opacity: 0.3;
+  transform: translateY(0);
+  transition: opacity var(--duration-500) var(--ease-base), transform var(--duration-500) var(--ease-base);
+}
+
+.reveal-word.is-visible {
+  opacity: 1;
+}
