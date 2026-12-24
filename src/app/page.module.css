@@ -815,12 +815,13 @@
   .backToTop { margin-left: auto; }
 }
 
-@media (max-width: 390px) {
-  .heroContent { padding-right: 21px; padding-left: 21px; }
-  .heroTitle { font-size: clamp(3.25rem, 15vw, 4rem); }
-  .imageWrapper { height: auto; min-height: 0; aspect-ratio: 1525 / 704; }
-  .aboutImageWrapper, .whatWeDoImageWrapper { height: auto; aspect-ratio: 1.8; }
-  .aboutImageWrapper { aspect-ratio: 4080 / 1884; }
+@media (max-width: 700px) {
+  .footerSupport { width: 100%; align-items: stretch; }
+  .donationChat { width: 100%; }
+  .donationModal { padding: 30px 22px 24px; border-radius: 18px; }
+  .donationModal h2 { max-width: 280px; font-size: 35px; }
+  .donationAccount > div { align-items: flex-start; flex-direction: column; gap: 7px; }
+  .donationAccount strong { text-align: left; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1044,12 +1045,17 @@
 }
 
 /* ── FOOTER DONATION CHAT ── */
+.footerSupport {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
 .donationChat {
-  position: fixed;
-  z-index: 40;
-  right: 28px;
-  bottom: 28px;
-  width: min(330px, calc(100vw - 32px));
+  position: relative;
+  z-index: 1;
+  width: min(330px, 100%);
   min-height: 82px;
   display: grid;
   grid-template-columns: 46px 1fr 18px;
@@ -1060,7 +1066,7 @@
   border-radius: 18px;
   background: #f7edcf;
   color: #171612;
-  box-shadow: 0 18px 50px rgb(0 0 0 / 24%);
+  box-shadow: 0 12px 36px rgb(0 0 0 / 18%);
   text-align: left;
   cursor: pointer;
   animation: donationChatIn .55s cubic-bezier(.22, 1, .36, 1) both;
@@ -1150,7 +1156,8 @@
 @keyframes donationModalIn { from { opacity: 0; transform: translateY(12px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
 
 @media (max-width: 700px) {
-  .donationChat { right: 16px; bottom: 16px; width: calc(100vw - 32px); }
+  .footerSupport { width: 100%; align-items: stretch; }
+  .donationChat { width: 100%; }
   .donationModal { padding: 30px 22px 24px; border-radius: 18px; }
   .donationModal h2 { max-width: 280px; font-size: 35px; }
   .donationAccount > div { align-items: flex-start; flex-direction: column; gap: 7px; }

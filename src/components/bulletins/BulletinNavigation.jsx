@@ -47,7 +47,7 @@ export default function BulletinNavigation({ activePage = "Bulletin", home = fal
 
     <div id="bulletin-mobile-menu" className={`${s.mobileMenu} ${open ? s.mobileMenuOpen : ""}`} aria-hidden={!open}>
       <div className={s.mobileMenuTop}>
-        <span className={s.mobileMenuBrand}>TTRGIG <i>·</i> THE TRUE REVELATION</span>
+        <span className={s.mobileMenuBrand}>TTRGIG</span>
         <button type="button" className={s.mobileClose} onClick={closeMenu} aria-label="Close navigation menu"><span /><span /></button>
       </div>
       <nav className={s.mobileLinks} aria-label="Mobile navigation" inert={!open}>
