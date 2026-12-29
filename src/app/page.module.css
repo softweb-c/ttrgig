@@ -763,7 +763,7 @@
   .page { overflow-x: clip; }
   .heroSection { height: auto; min-height: 0; align-items: stretch; padding-top: 64px; }
   .heroContent { align-items: flex-start; margin: 0; padding: clamp(40px, 7vh, 64px) 25px 0; text-align: left; }
-  .heroTitle { margin: 0 0 17px; font-size: clamp(3.45rem, 15vw, 5rem); letter-spacing: -.055em; }
+  .heroTitle { margin: 0 0 17px; font-size: clamp(3.45rem, 15vw, 3.65rem); letter-spacing: -.055em; }
   .heroSubtitle { max-width: 390px; margin: 0 0 23px; color: #504d46; font-size: 16px; line-height: 1.55; }
   .heroSubtitle br { display: none; }
   .ctaButton { gap: 12px; padding: 13px 21px; font-size: 13px; }
